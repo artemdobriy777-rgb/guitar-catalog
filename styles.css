@@ -1,0 +1,172 @@
+:root {
+    --black: #111;
+    --dark-brown: #2b1b14;
+    --whiskey: #8b5a2b;
+    --gold: #c9a24d;
+    --cream: #f5f1e8;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Georgia", serif;
+    background-color: var(--black);
+    color: var(--cream);
+}
+
+/* ===== HEADER ===== */
+
+.header {
+    background: linear-gradient(
+        to right,
+        var(--black),
+        var(--dark-brown)
+    );
+    padding: 20px 40px;
+    border-bottom: 2px solid var(--gold);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo img {
+    width: 45px;
+    height: 45px;
+    filter: sepia(40%);
+}
+
+.logo span {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: var(--gold);
+    text-transform: uppercase;
+}
+
+/* ===== FILTERS ===== */
+
+.filters {
+    background-color: var(--dark-brown);
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    border-bottom: 1px solid var(--gold);
+}
+
+.filters input {
+    padding: 10px;
+    background-color: var(--black);
+    border: 1px solid var(--gold);
+    color: var(--cream);
+    width: 200px;
+}
+
+.filters input::placeholder {
+    color: #aaa;
+}
+
+.filters button {
+    padding: 10px 20px;
+    background-color: var(--whiskey);
+    border: none;
+    color: var(--cream);
+    font-weight: bold;
+    cursor: pointer;
+    letter-spacing: 1px;
+}
+
+.filters button:hover {
+    background-color: var(--gold);
+    color: var(--black);
+}
+
+/* ===== CATALOG ===== */
+
+.catalog {
+    padding: 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+/* ===== CARD ===== */
+
+.card {
+    background: linear-gradient(
+        to bottom,
+        var(--dark-brown),
+        #1a0f0a
+    );
+    border: 1px solid var(--gold);
+    padding: 20px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.7);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    margin-top: 0;
+    color: var(--gold);
+    letter-spacing: 1px;
+}
+
+.card p {
+    margin: 6px 0;
+}
+
+.price {
+    color: var(--whiskey);
+    font-size: 18px;
+    font-weight: bold;
+}
+/* ===== img gitar ===== */
+.guitar-img {
+    width: 100%;
+    height: 260px;
+    object-fit: contain;
+    border: 1px solid var(--gold);
+    margin-bottom: 15px;
+}
+.description {
+    font-size: 14px;
+    color: #ddd;
+    line-height: 1.4;
+}
+/* ===== FOOTER ===== */
+
+.footer {
+    background-color: var(--black);
+    border-top: 2px solid var(--gold);
+    padding: 25px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.footer p {
+    margin: 5px 0;
+}
+
+.socials {
+    margin-top: 10px;
+}
+
+.socials a {
+    color: var(--gold);
+    margin: 0 10px;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.socials a:hover {
+    color: var(--whiskey);
+}
